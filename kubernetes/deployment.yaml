@@ -19,6 +19,6 @@ spec:
     spec:
       containers:
         - name: devops-app
-          image: SEU_USUARIO/devops-app
+          image: rguinalz/devops-app
           ports:
             - containerPort: 5000
