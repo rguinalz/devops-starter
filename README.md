@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ![Docker](https://img.shields.io/badge/Docker-Container-blue?logo=docker)
 
 ![Python](https://img.shields.io/badge/Python-3.11-yellow?logo=python)
